@@ -49,7 +49,7 @@ int main(){
     Logger* log2 = Logger::getInstance();
     log2->log("second message");
 
-    if(&log1 == &log2){
+    if(log1 == log2){
         cout<<"both log1 ad log2 are pointing towards the same object\n";
     }
 
