@@ -1,19 +1,6 @@
 // observer design pattern implementation
 // youtube channel notification system
 
-// Ek YouTube Channel Notification System design karein C++ mein using Observer Design Pattern:
-// Observer Interface (Subscriber):
-// Virtual destructor lagayein.
-// Pure virtual function: virtual void update(const string& channelName, const string& videoTitle) = 0;
-// Concrete Observers (2 classes):
-// MobileUser (private userName store kare aur print kare: "[Mobile Push to <userName>] <channelName> uploaded: <videoTitle>").
-// EmailSubscriber (private email store kare aur print kare: "[Email to <email>] New video from <channelName>: <videoTitle>").
-// Subject Class (YouTubeChannel):
-// Private members: channelName, latestVideo, aur vector<Subscriber*> subscribers.
-// Methods: subscribe(Subscriber*), unsubscribe(Subscriber*), notifySubscribers(), aur uploadVideo(const string& title) (jo latestVideo update karke automatically notifySubscribers() call kare).
-// main() Function:
-// Ek channel banayein (e.g., "CodeWithRahul"), 3 subscribers add karein, ek video upload karein, phir 1 subscriber ko unsubscribe karke doosra video upload karein.
-
 
 #include <iostream>
 #include <algorithm>
