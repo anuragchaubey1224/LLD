@@ -113,3 +113,18 @@ int main(){
 
     return 0;
 }
+
+// Modern Safe Observer List inside WeatherStation:
+// vector<weak_ptr<Observer>> observers;
+
+// void notify() {
+//     for (auto it = observers.begin(); it != observers.end(); ) {
+//         if (auto obs = it->lock()) { // Check: Kya observer abhi zinda hai?
+//             obs->update(currentTemperature);
+//             ++it;
+//         } else {
+//             // Observer destroy ho chuka hai! Automatically list se hata do (No Dangling Pointer!)
+//             it = observers.erase(it);
+//         }
+//     }
+// }
